@@ -1,0 +1,1 @@
+{"version":"1.0","configurations":[{"name":"构建并校验站簿","type":"terminal","command":"bash build.sh"},{"name":"打开安装器","type":"terminal","command":"termux-open StationBook.apk"}]}

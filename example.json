@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "primary",
+      "name": "示例站",
+      "group": "常用",
+      "enabled": false,
+      "base": "https://example.org/v1",
+      "api": "chat",
+      "timeout": 30,
+      "paths": {},
+      "models": [
+        {"id":"vendor/model-a","alias":"model-a","api":"chat","inherit":true,"chatLimit":"max_tokens","baseURL":"https://example.org/v1","verifiedAt":null}
+      ]
+    }
+  ]
+}
